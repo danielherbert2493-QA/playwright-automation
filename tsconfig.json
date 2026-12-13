@@ -1,0 +1,16 @@
+{
+  // Playwright runs TypeScript directly; this file is for your editor and `npm run typecheck`.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", ".features-gen", "playwright-report", "test-results"]
+}

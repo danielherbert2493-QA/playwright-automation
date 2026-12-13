@@ -1,8 +1,16 @@
-
-# Playwright
+# Dependencies
 node_modules/
+
+# Playwright output
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Local settings and secrets: never commit them.
+.env
+.env.*
+
+# playwright-bdd: tests generated from .feature files (re-created by `npx bddgen`)
+/.features-gen/

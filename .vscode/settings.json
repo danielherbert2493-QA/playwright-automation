@@ -1,0 +1,6 @@
+{
+  // For the Cucumber extension: highlights .feature files, autocompletes steps,
+  // and lets you Ctrl+click a step to jump to its definition.
+  "cucumber.features": ["features/**/*.feature"],
+  "cucumber.glue": ["steps/**/*.ts"]
+}
